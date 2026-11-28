@@ -22,3 +22,5 @@ li button{padding:3px 8px;font-size:12px}
 #msg{color:#ff9d9d;font-size:13px;min-height:18px}
 #map{flex:1;min-height:100vh}
 @media(max-width:760px){body{flex-direction:column}aside{width:100%;border:0}#map{min-height:60vh}}
+.dark-tiles{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.6)}
+.leaflet-container{background:#0b1220}
