@@ -2,8 +2,8 @@ const $ = id => document.getElementById(id);
 let cid = 'anon-' + Math.random().toString(36).slice(2);
 try { cid = localStorage.getItem('cid') || (localStorage.setItem('cid', cid), cid); } catch (e) {}
 
-const map = L.map('map', { worldCopyJump: true }).setView([20, 0], 2);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png', { attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 8 }).addTo(map);
+const map = L.map('map', { worldCopyJump: true, minZoom: 2 }).setView([20, 0], 2);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 18, className: 'dark-tiles' }).addTo(map);
 const icon = L.divIcon({ className: '', html: '<div style="width:18px;height:18px;border-radius:50%;background:#ffb347;box-shadow:0 0 0 6px #ffb34744,0 0 24px #ffb347"></div>', iconSize: [18, 18], iconAnchor: [9, 9] });
 const marker = L.marker([0, 0], { icon }).addTo(map);
 const trail = L.polyline([], { color: '#ffb347', weight: 2, opacity: .6, dashArray: '4 6' }).addTo(map);
