@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbit Watch</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<link rel="stylesheet" href="style.css"></head><body>
+<aside>
+<h1>Orbit Watch</h1>
+<p class="sub">The International Space Station, right now.</p>
+<div class="stats">
+<div class="stat"><b id="sLat">--</b><span>Latitude</span></div>
+<div class="stat"><b id="sLon">--</b><span>Longitude</span></div>
+<div class="stat"><b id="sAlt">--</b><span>Altitude (km)</span></div>
+<div class="stat"><b id="sVel">--</b><span>Speed (km/h)</span></div>
+</div>
+<h2>My spots</h2>
+<p class="hint">Click the map or use your location, name the spot, then save it to see when the station passes overhead.</p>
+<form id="f"><input id="name" placeholder="Spot name, e.g. Home" maxlength="60" required>
+<div class="row"><button type="submit">Save spot</button><button type="button" class="ghost" id="loc">Use my location</button></div></form>
+<div id="msg" role="status"></div>
+<ul id="list"></ul>
+</aside>
+<div id="map" role="region" aria-label="Live ISS map"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="app.js"></script></body></html>
